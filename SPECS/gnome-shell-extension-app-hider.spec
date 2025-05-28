@@ -1,3 +1,5 @@
+# Namespace: https://extensions.gnome.org/extension/5895/app-hider/
+
 %global extension       app-hider
 %global developer       lynith.dev
 %global uuid            %{extension}@%{developer}

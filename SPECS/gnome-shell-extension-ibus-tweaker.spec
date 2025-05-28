@@ -1,3 +1,5 @@
+# Namespace: https://extensions.gnome.org/extension/2820/ibus-tweaker/
+
 %global extension       ibus-tweaker
 %global developer       tuberry.github.com
 %global uuid            %{extension}@%{developer}

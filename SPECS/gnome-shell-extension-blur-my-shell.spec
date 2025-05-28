@@ -1,3 +1,5 @@
+# Namespace: https://extensions.gnome.org/extension/3193/blur-my-shell/
+
 %global extension       blur-my-shell
 %global developer       aunetx
 %global uuid            %{extension}@%{developer}

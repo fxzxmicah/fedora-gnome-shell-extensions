@@ -1,9 +1,11 @@
+# Namespace: https://extensions.gnome.org/extension/6807/system-monitor/
+
 %global extension       system-monitor
 %global developer       gnome-shell-extensions.gcampax.github.com
 %global uuid            %{extension}@%{developer}
 
 Name:           gnome-shell-extension-%{extension}
-Version:        8
+Version:        9
 Release:        %autorelease
 Summary:        GNOME Shell extension to monitor system from the top bar
 License:        GPL-2.0-only
