@@ -5,8 +5,8 @@
 %global uuid            %{extension}@%{developer}
 
 Name:           gnome-shell-extension-%{extension}
-Version:        23
-Release:        %autorelease
+Version:        25
+Release:        %{autorelease}
 Summary:        GNOME Shell extension to hide apps in GNOME's app menu
 License:        GPL-2.0-only
 URL:            https://github.com/LynithDev/gnome-app-hider
@@ -16,7 +16,7 @@ Source:         https://extensions.gnome.org/extension-data/%{extension}%{develo
 
 Source1:        %{url}/raw/refs/heads/master/LICENSE#/LICENSE.%{extension}
 
-Requires:       gnome-shell >= 48
+Requires:       gnome-shell >= 49
 Recommends:     gnome-extensions-app
 Provides:       %{extension} = %{version}-%{release}
 
@@ -64,4 +64,4 @@ cp -a locale %{buildroot}%{_datadir}/
 
 
 %changelog
-%autochangelog
+%{autochangelog}

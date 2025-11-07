@@ -6,7 +6,7 @@ on:
 jobs:
   job:
     runs-on: ubuntu-latest
-    container: fedora:latest
+    container: fedora:${{ github.ref_name }}
 
     steps:
     - name: Checkout Code

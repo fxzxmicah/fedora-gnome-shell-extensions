@@ -5,8 +5,8 @@
 %global uuid            %{extension}@%{developer}
 
 Name:           gnome-shell-extension-%{extension}
-Version:        68
-Release:        %autorelease
+Version:        70
+Release:        %{autorelease}
 Summary:        GNOME Shell extension to add a blur look to different parts of the GNOME Shell
 License:        GPL-3.0-only
 URL:            https://github.com/aunetx/blur-my-shell
@@ -14,7 +14,7 @@ BuildArch:      noarch
 
 Source:         https://extensions.gnome.org/extension-data/%{extension}%{developer}.v%{version}.shell-extension.zip
 
-Requires:       gnome-shell >= 48
+Requires:       gnome-shell >= 49
 Recommends:     gnome-extensions-app
 Provides:       %{extension} = %{version}-%{release}
 
@@ -68,4 +68,4 @@ cp -a locale %{buildroot}%{_datadir}/
 
 
 %changelog
-%autochangelog
+%{autochangelog}

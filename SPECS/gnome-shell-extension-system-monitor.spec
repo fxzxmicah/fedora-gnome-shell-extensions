@@ -5,8 +5,8 @@
 %global uuid            %{extension}@%{developer}
 
 Name:           gnome-shell-extension-%{extension}
-Version:        9
-Release:        %autorelease
+Version:        14
+Release:        %{autorelease}
 Summary:        GNOME Shell extension to monitor system from the top bar
 License:        GPL-2.0-only
 URL:            https://gitlab.gnome.org/GNOME/gnome-shell-extensions/-/tree/main/extensions/system-monitor
@@ -16,8 +16,8 @@ Source:         https://extensions.gnome.org/extension-data/%{extension}%{develo
 
 Patch0:         system-monitor.patch
 
-Requires:       gnome-shell >= 48
-Requires:       gnome-shell-extension-common >= 48
+Requires:       gnome-shell >= 49
+Requires:       gnome-shell-extension-common >= 49
 Recommends:     gnome-extensions-app
 Provides:       %{extension} = %{version}-%{release}
 
@@ -59,4 +59,4 @@ install -D -p -m 0644 \
 
 
 %changelog
-%autochangelog
+%{autochangelog}
