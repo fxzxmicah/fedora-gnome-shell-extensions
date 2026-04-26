@@ -1,6 +1,8 @@
---- extension.js	2024-12-06 19:07:16.074979847 +0800
-+++ extension.js.new	2024-12-06 19:07:17.741978470 +0800
-@@ -408,9 +408,6 @@
+diff --git extension.js extension.js.new
+index 975cf52..850d8ef 100644
+--- extension.js
++++ extension.js.new
+@@ -409,9 +409,6 @@ class Indicator extends PanelMenu.Button {
              Gio.SettingsBindFlags.GET);
          box.add_child(this._dlSection);
  
@@ -10,7 +12,7 @@
          this._cpuItem = this.menu.addAction(_('CPU'),
              () => this._toggleSettings('show-cpu'));
          this._memItem = this.menu.addAction(_('Memory'),
-@@ -422,29 +419,20 @@
+@@ -423,29 +420,20 @@ class Indicator extends PanelMenu.Button {
          this._dlItem = this.menu.addAction(_('Download'),
              () => this._toggleSettings('show-download'));
  
@@ -45,10 +47,10 @@
      _openSystemMonitor() {
          this._systemMonitorApp.activate();
          Main.overview.hide();
-@@ -479,7 +467,8 @@
+@@ -480,7 +468,8 @@ class Indicator extends PanelMenu.Button {
  export default class SystemMonitorExtension extends Extension {
      enable() {
-         this._indicator = new Indicator(this.getSettings());
+         this._indicator = new Indicator(this);
 -        Main.panel.addToStatusArea(this.uuid, this._indicator);
 +        let pos = Main.sessionMode.panel.left.length;
 +        Main.panel.addToStatusArea(this.uuid, this._indicator, pos, 'left');
