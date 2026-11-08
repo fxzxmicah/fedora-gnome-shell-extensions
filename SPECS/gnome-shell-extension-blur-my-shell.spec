@@ -5,7 +5,7 @@
 %global uuid            %{extension}@%{developer}
 
 Name:           gnome-shell-extension-%{extension}
-Version:        71
+Version:        77
 Release:        %{autorelease}
 Summary:        GNOME Shell extension to add a blur look to different parts of the GNOME Shell
 License:        GPL-3.0-only
@@ -14,7 +14,7 @@ BuildArch:      noarch
 
 Source:         https://extensions.gnome.org/extension-data/%{extension}%{developer}.v%{version}.shell-extension.zip
 
-Requires:       gnome-shell >= 50
+Requires:       gnome-shell >= 51
 Recommends:     gnome-extensions-app
 Provides:       %{extension} = %{version}-%{release}
 
@@ -45,7 +45,10 @@ cp -a components %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
 cp -a conveniences %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
 cp -a dbus %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
 cp -a effects %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
+cp -a pipelines %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
 cp -a preferences %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
+cp -a render %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
+cp -a settings %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
 cp -a ui %{buildroot}%{_datadir}/gnome-shell/extensions/%{uuid}/
 
 cp -a icons %{buildroot}%{_datadir}/

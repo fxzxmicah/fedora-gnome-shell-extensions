@@ -1,7 +1,7 @@
-diff --git extension.js extension.js.new
+diff --git extension.js extension.js
 index 975cf52..850d8ef 100644
 --- extension.js
-+++ extension.js.new
++++ extension.js
 @@ -409,9 +409,6 @@ class Indicator extends PanelMenu.Button {
              Gio.SettingsBindFlags.GET);
          box.add_child(this._dlSection);

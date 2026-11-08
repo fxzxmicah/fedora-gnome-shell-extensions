@@ -5,7 +5,7 @@
 %global uuid            %{extension}@%{developer}
 
 Name:           gnome-shell-extension-%{extension}
-Version:        50
+Version:        52
 Release:        %{autorelease}
 Summary:        GNOME Shell extension to manage IBus input methods
 License:        GPL-3.0-or-later
@@ -16,7 +16,7 @@ Source:         https://extensions.gnome.org/extension-data/%{extension}%{develo
 
 Source1:        %{url}/raw/refs/heads/master/LICENSE.md#/LICENSE.%{extension}
 
-Requires:       gnome-shell >= 50
+Requires:       gnome-shell >= 51
 Recommends:     gnome-extensions-app
 Provides:       %{extension} = %{version}-%{release}
 
